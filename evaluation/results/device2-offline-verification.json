@@ -1,0 +1,30 @@
+{
+    "started":  "2026-12-27T22:57:11.4958632+05:30",
+    "cpu":  "Intel(R) Core(TM) 7 150U",
+    "ramBytes":  16876888064,
+    "connectivityCheck":  "No physical adapter up or non-loopback default route before and after",
+    "answerSeconds":  15.226656799999999,
+    "answer":  {
+                   "status":  "answered",
+                   "answer":  "Jawaharlal Nehru Technological University Hyderabad (JNTUH)",
+                   "evidence":  [
+                                    {
+                                        "passage":  9,
+                                        "page":  6,
+                                        "quote":  "The Undergraduate Degree of B.Tech shall be conferred by Jawaharlal Nehru Technological University Hyderabad (JNTUH), Hyderabad,"
+                                    },
+                                    {
+                                        "passage":  10,
+                                        "page":  6,
+                                        "quote":  "conferred by Jawaharlal Nehru Technological University Hyderabad (JNTUH), Hyderabad,"
+                                    }
+                                ]
+               },
+    "eligibility":  {
+                        "status":  "unknown",
+                        "answer":  "Condonation may be granted by the committee; it is not automatic.",
+                        "page":  7,
+                        "clause":  "GR24 Â§6(aâd), attendance requirements"
+                    },
+    "pdfStatus":  "206"
+}
