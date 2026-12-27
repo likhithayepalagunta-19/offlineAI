@@ -1,4 +1,5 @@
 import json
+import os
 from urllib.request import Request, ProxyHandler, build_opener
 
 LOCAL = build_opener(ProxyHandler({}))
@@ -23,9 +24,13 @@ ANSWER_SCHEMA = {
 
 
 def request(port, route, payload):
+    headers = {"Content-Type": "application/json"}
+    key = os.getenv("LLAMA_API_KEY")
+    if key:
+        headers["Authorization"] = f"Bearer {key}"
     req = Request(
         f"http://127.0.0.1:{port}{route}", json.dumps(payload).encode(),
-        {"Content-Type": "application/json"},
+        headers,
     )
     with LOCAL.open(req, timeout=180) as response:
         return json.load(response)

@@ -6,37 +6,40 @@ Status: Pending / Active / Blocked / Complete
 
 - [x] P0.01 Initialize project structure and Git.
 - [x] P0.02 Configure isolated GitHub identity.
-- [ ] P0.03 [Partial] Verify both laptops (i7 and Python 3.12 verified).
+- [ ] P0.03 [Blocked: Core 7 laptop unavailable] Verify both laptops (i7 and Python 3.12 verified).
 - [x] P0.04 Approve requirements and engineering plan.
 
 ## Milestone 1 - Parts A and B
 
 ### Design
 
-- [ ] M1.01 [Active] Research and compare eligible local models.
+- [x] M1.01 Research and compare eligible local models.
 - [x] M1.02 Verify the public 40+ page source and download-only use.
 - [x] M1.03 Approve architecture and technology stack.
 
 ### Implementation
 
 - [x] M1.04 Implement and verify PDF extraction and physical page metadata.
-- [ ] M1.05 [Active] Verify BM25 and hybrid retrieval.
-- [ ] M1.06 Implement local AI inference.
-- [ ] M1.07 Implement cited answers and abstention.
-- [ ] M1.08 Implement usable assistant interface.
-- [ ] M1.09 Verify end-to-end offline operation.
+- [x] M1.05 Verify BM25 and hybrid retrieval wiring.
+- [x] M1.06 Implement local AI inference.
+- [x] M1.07 Implement cited answers and abstention.
+- [x] M1.08 Verify the loopback UI, source link and eligibility navigator.
+- [ ] M1.09 [Blocked: network-off test host] Verify end-to-end with external network disabled.
+
+- [x] M1.19 Verify fresh setup through first cited answer on the i7.
+- [x] M1.20 Verify setup and launch from a Windows path containing spaces.
 
 ### Evaluation
 
 - [ ] M1.10 [Blocked: owner-authored dataset] Author and freeze the 25-question evaluation set.
 - [x] M1.11 Define metrics and evaluation procedure.
-- [ ] M1.12 Run baseline evaluation.
-- [ ] M1.13 Select one controlled improvement.
-- [ ] M1.14 Run improved evaluation.
+- [ ] M1.12 [Blocked: frozen owner dataset] Run baseline evaluation.
+- [x] M1.13 Select one controlled improvement.
+- [ ] M1.14 [Blocked: frozen owner dataset] Run improved evaluation.
 - [ ] M1.15 Compare both runs.
 - [ ] M1.16 Analyze the three worst failures.
 - [ ] M1.17 Prepare the evaluation spreadsheet.
-- [ ] M1.18 Milestone 1 review and approval.
+- [ ] M1.18 [Blocked: official evaluation and offline/hardware checks] Milestone 1 review and approval.
 
 ## Milestone 2 - Parts C and D
 

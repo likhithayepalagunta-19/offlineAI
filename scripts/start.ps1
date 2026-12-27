@@ -53,7 +53,12 @@ function Wait-LocalModel($process, $port) {
     throw "Model did not become ready; see .local/server-$port.err"
 }
 $processes = @()
+$previousKey = $env:LLAMA_API_KEY
 try {
+    $keyBytes = New-Object byte[] 32
+    $rng = [Security.Cryptography.RandomNumberGenerator]::Create()
+    try { $rng.GetBytes($keyBytes) } finally { $rng.Dispose() }
+    $env:LLAMA_API_KEY = [Convert]::ToBase64String($keyBytes)
     $startTime = [Diagnostics.Stopwatch]::StartNew()
     $chat = Start-LocalModel $weights 8091 @('--reasoning', 'off')
     $processes += $chat
@@ -90,4 +95,5 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Assistant exited with an error.' }
 } finally {
     $processes | Where-Object { -not $_.HasExited } | Stop-Process
+    $env:LLAMA_API_KEY = $previousKey
 }

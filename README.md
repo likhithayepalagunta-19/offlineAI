@@ -9,13 +9,17 @@ Install uv and Git first. Use a writable checkout on either Windows x64 laptop: 
 From the checkout in PowerShell:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts/setup.ps1 -Pilot
-powershell -ExecutionPolicy Bypass -File scripts/start.ps1 -Model qwen
+powershell -ExecutionPolicy Bypass -File scripts/setup.ps1
+powershell -ExecutionPolicy Bypass -File scripts/start.ps1
 ```
 
-Visit http://127.0.0.1:8080. Use Ctrl+C to stop. Setup requires internet; start does not download anything. Pilot setup fetches three candidate weights, so it is not representative of single-model setup time. For hybrid pilot setup and launch add `-Hybrid` to both commands. Allow time for first-time indexing before the page opens. Status and the single-model setup path will be updated after qualification.
+Visit http://127.0.0.1:8080. Use Ctrl+C to stop. Setup requires internet; start does not download anything. Default setup downloads Granite 4.1 3B Q4_K_M (about 2.1 GB). Add `-Hybrid` to setup and launch to enable BGE + reciprocal rank fusion. Allow time for first-time indexing before the page opens. To reproduce technology qualification rather than normal setup, use `-Pilot` during setup and `-Model` during launch.
 
 Assets, uv-managed Python 3.12, the venv, indexes and caches remain in the checkout. If a model fails to start, check the matching server log under `.local/`. On networks with restricted downloads, copy the pinned assets from a previously set up checkout into their manifest locations, then run setup to verify the hashes.
+
+## Verified first run
+
+A clean baseline install on the i7 took 6 min 41 s through the first cited answer with Git and uv already installed. Speed depends on download bandwidth and CPU load. A second path containing a space was also tested on that laptop. Core 7 150U and external-network-disabled verification are still pending. See [qualification results](documentation/export/M1_QUALIFICATION.md).
 
 ## Evaluation
 
