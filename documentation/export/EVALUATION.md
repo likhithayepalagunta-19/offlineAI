@@ -1,4 +1,4 @@
-# Evaluation Protocol
+﻿# Evaluation Protocol
 
 ## Dataset
 
@@ -56,11 +56,19 @@ Do not choose or report performance targets as actual results.
 
 The separate [pilot set](../../evaluation/pilot/cases.json) is for technical qualification only. Do not merge it into the official set. The project owner supplies a JSON array containing unique id, category, question, expected and pages fields. Use null and an empty pages array for an unanswerable case. Record and retain the SHA-256 before either run.
 
-From the checkout, after verification of the model and assets:
+Save the owner-authored set as evaluation/questions/official.json. Use the same plugged-in i7 host for both arms, and close any other local assistant instance first. The single command validates the counts and references, copies the input bytes to a dated results folder, checks the SHA-256 before each arm, and runs BM25 followed by hybrid. The only experimental factor is retrieval configuration.
 
-    powershell -ExecutionPolicy Bypass -File scripts/start.ps1 -Official -Dataset evaluation/questions/official.json -Output evaluation/results/baseline.jsonl
-    powershell -ExecutionPolicy Bypass -File scripts/start.ps1 -Official -Hybrid -Dataset evaluation/questions/official.json -Output evaluation/results/hybrid.jsonl
+    powershell -NoProfile -ExecutionPolicy Bypass -File scripts/benchmark.ps1 -CheckOnly
+    powershell -NoProfile -ExecutionPolicy Bypass -File scripts/benchmark.ps1
+
+The check-only command does not start inference. Fifty responses at the pilot mean of 64.7 seconds would take about 54 minutes before grading; official timing may differ. Do not change model, context, prompts, hardware, corpus, thresholds or token settings to meet a deadline.
+
+To create grading CSVs after a completed or interrupted pair, point the exporter at the dated run folder and a new output folder:
+
+    .venv/Scripts/python.exe evaluation/export_scores.py --run evaluation/results/official-<timestamp> --output evaluation/results/grades-<timestamp>
 
 Output paths must be new. Each JSONL keeps the returned result and raw model content for every case, including failures. Cold model startup and process working sets are recorded separately in the memory sidecar. Process peaks are not simultaneous system RAM measurements. Per-question seconds include retrieval, inference and evidence validation but not index creation. Use the same hardware, pinned model/configuration and power conditions; record them before running.
 
 Grade the user-visible answers against the frozen reference, checking each quote against its PDF page and assessing whether it supports the claim. A string-matching quote is not proof that it entails the answer. Record failures, including malformed output and false abstentions, in the evaluation sheet. Do not put pilot diagnostics in the official sheet.
+
+After grading both generated CSVs, keep the original JSONL unchanged and point the exporter at the reviewed CSV folder with `--review`. Fill correctness and hallucination as 0 or 1, and fill the two citation counts, using 0 and 0 when no citations were displayed. The exporter verifies the match to recorded IDs and displayed citation counts, then produces aggregate accuracy, hallucination, citation accuracy and correct-abstention rates. Read the sidecars for per-process peak memory and distinguish them from total system memory.
