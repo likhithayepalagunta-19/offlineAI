@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GR24 Academic Assistant</title>
+<style>
+body { font: 1rem/1.55 system-ui, sans-serif; background: #f4f6f3; color: #172d24; margin: 0; }
+main { max-width: 46rem; margin: 8vh auto; padding: 1.5rem; }
+h1 { font: 2.7rem Georgia, serif; margin-bottom: .3rem; }
+a { color: #125d43; }
+textarea { width: 100%; box-sizing: border-box; padding: .9rem; margin: .4rem 0; font: inherit; }
+button { background: #174735; color: white; border: 0; padding: .65rem 1.2rem; font: inherit; cursor: pointer; }
+li { margin-bottom: .6rem; }
+</style>
+<main>
+<h1>GR24 Academic Assistant</h1>
+<p><a href="/source.pdf">GRIET B.Tech CSE (AI &amp; ML) regulations and syllabus</a></p>
+<form>
+<label for="question">Ask about the document</label>
+<textarea id="question" rows="3" maxlength="1000" required></textarea>
+<button>Ask</button>
+</form>
+<section aria-live="polite"><p id="answer"></p><ul id="evidence"></ul></section>
+<section>
+<h2>Academic Eligibility Navigator</h2>
+<form id="attendance-form">
+<label>Aggregate semester attendance (%) <input type="number" min="0" max="100" step="any"></label>
+<label>Condonation
+<select><option value="unknown">Unknown</option><option value="granted">Granted</option><option value="denied">Denied</option></select>
+</label>
+<button>Check attendance</button>
+</form>
+<p id="eligibility" aria-live="polite"></p>
+</section>
+</main>
+<script>
+const form = document.querySelector('form');
+const button = form.querySelector('button');
+const answer = document.querySelector('#answer');
+const evidence = document.querySelector('#evidence');
+form.addEventListener('submit', async event => {
+    event.preventDefault();
+    button.disabled = true;
+    evidence.replaceChildren();
+    answer.textContent = 'Searching and checking evidence…';
+    try {
+        const response = await fetch('/answer', {
+            method: 'POST', headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({question: form.querySelector('textarea').value})
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(typeof result.detail === 'string' ? result.detail : 'Could not process the question.');
+        answer.textContent = result.answer;
+        for (const source of result.evidence) {
+            const item = document.createElement('li');
+            const link = document.createElement('a');
+            link.href = '/source.pdf#page=' + source.page;
+            link.textContent = 'PDF page ' + source.page;
+            item.append(link, ' — ' + source.quote);
+            evidence.append(item);
+        }
+    } catch (error) {
+        answer.textContent = error.message;
+    } finally {
+        button.disabled = false;
+    }
+});
+const attendanceForm = document.querySelector('#attendance-form');
+attendanceForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    const output = document.querySelector('#eligibility');
+    const value = attendanceForm.querySelector('input').value;
+    try {
+        const response = await fetch('/eligibility', {
+            method: 'POST', headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({
+                attendance: value === '' ? null : Number(value),
+                condonation: attendanceForm.querySelector('select').value
+            })
+        });
+        if (!response.ok) throw new Error('Could not check attendance.');
+        const result = await response.json();
+        const link = document.createElement('a');
+        link.href = '/source.pdf#page=' + result.page;
+        link.textContent = result.clause + ' (PDF page ' + result.page + ')';
+        output.replaceChildren(result.answer + ' ', link);
+    } catch (error) {
+        output.textContent = error.message;
+    }
+});
+</script>
+</html>

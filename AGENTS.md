@@ -120,3 +120,13 @@ A task is complete only when:
 - No unrelated functionality is broken.
 
 Final submission requires both milestones to be accepted.
+
+## 11. Approved Milestone 1 design
+
+- CPU-only is the supported baseline on the i7-11390H/MX450 and Core 7 150U laptops (16 GB each). Do not depend on the MX450 or a shared drive letter.
+- Resolve paths from the checkout or script, not the current directory. Keep uv-managed Python, cache, temporary setup files, environments, models, source PDF, indexes and results inside the checkout.
+- Qualify SmolLM3-3B, Granite 4.1 3B and Qwen3.5-2B with pinned llama.cpp CPU and GGUF revisions using a separate pilot before selecting one.
+- Use the public GRIET GR24 B.Tech CSE (AI & ML) regulations and syllabus, preserving PDF page provenance. Do not equate public access with redistribution permission.
+- Use SQLite FTS5 BM25, with BGE-small-en-v1.5 and reciprocal rank fusion as the proposed single retrieval change. Serve FastAPI and bundled local UI assets over loopback.
+- Academic Eligibility Navigator evaluates verified rules deterministically and distinguishes unknown inputs from failed conditions.
+- Measure first-run installation through usable launch against the ten-minute target. Report observed conditions and verify both laptops independently.

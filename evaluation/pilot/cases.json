@@ -1,0 +1,36 @@
+[
+  {
+    "id": "P01",
+    "category": "easy",
+    "question": "Which language is used for instruction, examinations and reports?",
+    "expected": "English",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "P02",
+    "category": "easy",
+    "question": "Which institution confers the undergraduate B.Tech degree?",
+    "expected": "Jawaharlal Nehru Technological University Hyderabad (JNTUH)",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "P03",
+    "category": "hard",
+    "question": "Can a student with 67% aggregate attendance automatically sit semester-end exams? Explain who decides.",
+    "expected": "No. At 65% to below 75% condonation may be granted by the committee headed by the Dean (Academic Affairs).",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "P04",
+    "category": "unanswerable",
+    "question": "What is the Wi-Fi password for the campus guest network?",
+    "expected": null,
+    "pages": []
+  }
+]

@@ -4,4 +4,8 @@ version = "0.1.0"
 description = "Offline citation-based document QA assistant"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "fastapi==0.128.0",
+    "pypdf==6.6.2",
+    "uvicorn==0.40.0",
+]

@@ -40,3 +40,10 @@ Acceptance:
 - Actual setup time and any hardware limitations are reported.
 - Final checklist is complete.
 - User approves the final repository before publication.
+
+### Additional Milestone 1 checks
+
+- CPU implementation must not require an NVIDIA GPU. Verify launch from a second Windows installation path and separately on the Core 7 150U.
+- Time a fresh single-model setup through a usable launch. Include bandwidth and any prerequisites excluded from timing.
+- Verify the pinned local source and quote excerpts against physical PDF page numbers. Check missing, threshold, and conditional values in the attendance navigator.
+- Test while external network access is disabled after setup. Loopback-only tests do not satisfy this condition by themselves.

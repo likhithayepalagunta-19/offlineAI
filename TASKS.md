@@ -4,23 +4,23 @@ Status: Pending / Active / Blocked / Complete
 
 ## P0 - Foundation
 
-- [ ] P0.01 Initialize project structure and Git.
-- [ ] P0.02 Configure isolated GitHub identity.
-- [ ] P0.03 Verify laptop hardware and Python environment.
-- [ ] P0.04 Approve requirements and engineering plan.
+- [x] P0.01 Initialize project structure and Git.
+- [x] P0.02 Configure isolated GitHub identity.
+- [ ] P0.03 [Partial] Verify both laptops (i7 and Python 3.12 verified).
+- [x] P0.04 Approve requirements and engineering plan.
 
 ## Milestone 1 - Parts A and B
 
 ### Design
 
-- [ ] M1.01 Research and compare eligible local models.
-- [ ] M1.02 Select a properly licensed public 40+ page document.
-- [ ] M1.03 Approve architecture and technology stack.
+- [ ] M1.01 [Active] Research and compare eligible local models.
+- [x] M1.02 Verify the public 40+ page source and download-only use.
+- [x] M1.03 Approve architecture and technology stack.
 
 ### Implementation
 
-- [ ] M1.04 Implement PDF extraction and page metadata.
-- [ ] M1.05 Implement document indexing and retrieval.
+- [x] M1.04 Implement and verify PDF extraction and physical page metadata.
+- [ ] M1.05 [Active] Verify BM25 and hybrid retrieval.
 - [ ] M1.06 Implement local AI inference.
 - [ ] M1.07 Implement cited answers and abstention.
 - [ ] M1.08 Implement usable assistant interface.
@@ -28,8 +28,8 @@ Status: Pending / Active / Blocked / Complete
 
 ### Evaluation
 
-- [ ] M1.10 Author and freeze the 25-question evaluation set.
-- [ ] M1.11 Define metrics and evaluation procedure.
+- [ ] M1.10 [Blocked: owner-authored dataset] Author and freeze the 25-question evaluation set.
+- [x] M1.11 Define metrics and evaluation procedure.
 - [ ] M1.12 Run baseline evaluation.
 - [ ] M1.13 Select one controlled improvement.
 - [ ] M1.14 Run improved evaluation.

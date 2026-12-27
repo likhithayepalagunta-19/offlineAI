@@ -1,0 +1,32 @@
+{
+  "llama": {
+    "path": ".local/llama.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13732/llama-b13732-bin-win-cpu-x64.zip",
+    "sha256": "fbcc563d016f0347cfb99da335fd6e2e198bbf1661639a91a0eb186b3d0fd8eb"
+  },
+  "smol": {
+    "path": "models/smol.gguf",
+    "url": "https://huggingface.co/ggml-org/SmolLM3-3B-GGUF/resolve/4965cb60b150737b68a0408c36aeefb65078f894/SmolLM3-Q4_K_M.gguf",
+    "sha256": "8334b850b7bd46238c16b0c550df2138f0889bf433809008cc17a8b05761863e"
+  },
+  "granite": {
+    "path": "models/granite.gguf",
+    "url": "https://huggingface.co/ibm-granite/granite-4.1-3b-GGUF/resolve/ab4701481089b58a082ef63cc1cee738887293ff/granite-4.1-3b-Q4_K_M.gguf",
+    "sha256": "662b0626cd58f443baea23559b469df6576a81d349649c59413b36a9fb32eb29"
+  },
+  "qwen": {
+    "path": "models/qwen.gguf",
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3.5-2B-GGUF/resolve/7d26695454df6de5fbcce2e58681e62dae06ce43/Qwen_Qwen3.5-2B-Q4_K_M.gguf",
+    "sha256": "57a1085840f497d764a7fc5d346922dbde961efb54cc792ea81d694fd846a1d8"
+  },
+  "bge": {
+    "path": "models/bge.gguf",
+    "url": "https://huggingface.co/CompendiumLabs/bge-small-en-v1.5-gguf/resolve/d32f8c040ea3b516330eeb75b72bcc2d3a780ab7/bge-small-en-v1.5-f16.gguf",
+    "sha256": "f0b2fef971e8366438bfd2d9aefea1b0115919389448806d290237f638bae999"
+  },
+  "pdf": {
+    "path": "data/documents/gr24.pdf",
+    "url": "https://griet.ac.in/syllabus/ug/gr24/cse-ai-and-ml.pdf",
+    "sha256": "dccb3bc39305473e53eb20d594e8ba6f034c73295c51f02a9f7983c60b9fc871"
+  }
+}
