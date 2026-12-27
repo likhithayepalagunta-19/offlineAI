@@ -1,0 +1,8 @@
+﻿{
+    "started":  "2026-12-27T21:25:17.6847134+05:30",
+    "host":  "DELL-INSPIRON-1",
+    "cpu":  "11th Gen Intel(R) Core(TM) i7-11390H @ 3.40GHz",
+    "ramBytes":  16905961472,
+    "datasetSha256":  "2DC44D619EE14F858EC6FE70A4F6E204DB00616ABBE04D7CDA84C2BD9DDA22F1",
+    "comparison":  "BM25 then hybrid; pinned Granite 4.1 3B on CPU"
+}

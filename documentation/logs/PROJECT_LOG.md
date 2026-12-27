@@ -1,4 +1,24 @@
-﻿# Engineering Log
+# Engineering Log
+
+## Final submission packaging
+
+The owner accepted the official results as measured, not either milestone, and requested local packaging only. Replaced the README with the reviewer-oriented setup, implementation, results, artifact index and limitations. Checked all 43 README-relative links and fragments, 18 submission index links and eight official report links; cross-checked the approved dataset, 50 recorded responses, row-level grades, latency, working-set sidecars and 25 shortlist scores. Decoded the three-minute MP4 and checked both official scores on the readable one-page note. No application, benchmark or model was rerun or changed. No Core 7 or OS-network-disabled evidence was received. Local commit only; publication and both milestone acceptances are pending.
+
+## 2026-12-27 22:04 IST - official pair completed
+
+The unchanged paired runner exited 0. Both arms recorded 25 cases on the same host with matching approved dataset, source, model and runtime hashes. Graded displayed answers and their individual citations separately; independently matched all 26 displayed quotes to their physical PDF pages. BM25 9/25 correct, 48.57 s mean; hybrid 12/25, 40.23 s mean. Exported the two scored CSVs, summary and three-failure analysis. Completed after 22:00 IST; preserved the deadline snapshot and the raw outputs. No architecture change, push or milestone acceptance.
+
+## 2026-12-27 21:25 IST - approved official pair started
+
+The owner approved all 25 references, physical pages, and 10/10/5 categories. Copied the reviewed bytes to the read-only official dataset and ran the paired benchmark script without architecture or configuration changes. The dated run snapshot matches approved SHA-256 2dc44d619ee14f858ec6fe70a4f6e204db00616abbe04d7cda84c2bd9dda22f1. Preserved the AI-assisted draft and owner-review disclosure plus the documented limitations. BM25 starts first; hybrid follows using the same frozen snapshot and host.
+
+## 2026-12-27 - official reference review prepared
+
+Recorded provenance: AI-assisted draft reviewed and supplied by the owner. Verified references from the original 263 physical PDF pages using Poppler extraction and rendered table spot checks, without model inference. Checked absence candidates across all pages, and compared question intent with the four pilot cases. Draft and review are pending reference confirmation; no dataset freeze or benchmark execution occurred.
+
+## 2026-12-27 - university rubric approved
+
+The owner approved the existing scoring rubric and limitations. Finalized the shortlist status with scores, order, evidence, and ties unchanged. The evaluation message contained a question placeholder only; no official file was created and neither arm ran. The user requires direct PDF reference verification without the evaluated model and approval of the references before freezing.
 
 ## 2026-12-27 (deadline preparation) — frozen application; parallel packaging
 

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "How many total credits must a regular B.Tech student earn to complete the GR24 programme?",
+    "expected": "160 credits.",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "What is the maximum permitted duration of the regular B.Tech programme?",
+    "expected": "Eight academic years.",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "How many professional electives must a student select?",
+    "expected": "Six professional electives.",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "What is the minimum number of students required for a course to be offered?",
+    "expected": "At least 15 students must opt for the course. This is necessary, not a guarantee that it will be offered.",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What is the minimum CGPA required for the award of the B.Tech degree?",
+    "expected": "5.0.",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "What is the course code of Programming for Problem Solving?",
+    "expected": "GR24A1006 for the theory course.",
+    "pages": [
+      22,
+      37
+    ]
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "How many credits are allocated to Data Structures in the first-year second semester?",
+    "expected": "2 credits for the theory course, excluding the separately listed lab.",
+    "pages": [
+      22
+    ]
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "What are the prerequisites for the Cloud Computing professional elective?",
+    "expected": "Knowledge of operating systems, virtualization, and networking.",
+    "pages": [
+      119
+    ]
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "How many credits does the Machine Learning Lab carry?",
+    "expected": "1.5 credits.",
+    "pages": [
+      25,
+      154
+    ]
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "Is plagiarism checking compulsory for both phases of the project work?",
+    "expected": "Yes. A plagiarism check is compulsory for the Phase I and Phase II project-work reports under GRIET's policy.",
+    "pages": [
+      12
+    ]
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "A regular student completes all the prescribed credits but has a CGPA of 4.8. Does the student satisfy the stated degree-award requirements? Explain.",
+    "expected": "No. All 160 credits are required, but the award also requires a CGPA of at least 5.0; 4.8 falls below that threshold.",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "A student completes the regular course of study for the first year but earns only 45% of the prescribed credits. Can this student progress to the second year under GR24?",
+    "expected": "No. Promotion to the first semester of year two requires at least 50% of the credits prescribed through the end of year one; 45% is insufficient.",
+    "pages": [
+      15
+    ]
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "Compare the minimum credit requirements for promotion from the first year to the second year and from the second year to the third year.",
+    "expected": "At least 50% of prescribed credits through year one, semester two, for promotion to year two; at least 60% through year two, semester two, for promotion to year three. These are cumulative thresholds at the respective cutoffs, counting relevant regular and supplementary examinations.",
+    "pages": [
+      15,
+      16
+    ]
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "If a student scores 12 out of 40 in Continuous Internal Evaluation but nevertheless attends the Semester End Examination, what happens to the examination result?",
+    "expected": "The student's SEE performance in that subject or course is cancelled despite attendance, since 12/40 is below the 35% (14/40) CIE minimum for SEE eligibility.",
+    "pages": [
+      15
+    ]
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "Compare the total academic credits allocated to the first and second semesters of the first year. What is the combined total?",
+    "expected": "Semester I has 20.5 credits, one more than Semester II's 19.5 credits. Combined: 40 credits.",
+    "pages": [
+      22
+    ]
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "Compare the theory and laboratory credit allocations for Programming for Problem Solving and Data Structures.",
+    "expected": "Programming for Problem Solving has 2 theory credits and 1.5 lab credits (3.5 combined). Data Structures has 2 theory credits and 1 lab credit (3 combined). The theory allocations match, and the programming lab is worth 0.5 more credit.",
+    "pages": [
+      22
+    ]
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "If a course attracts more students than its available capacity, which selection priorities are used, and who decides whether additional sections should be offered?",
+    "expected": "First-come, first-served is the first priority; higher CGPA is the second. Where students from different departments opt for the course, students of the parent department receive priority. The concerned Head of Department decides whether to offer additional sections.",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "How are previously failed subjects and already earned credits handled when a GR22 student is readmitted under GR24 regulations?",
+    "expected": "Previously failed subjects must be passed under the regulations in which they were failed. Credits already earned count toward the award, together with credits earned under GR24 and any other regulations under which the student studied. There is no credit exemption.",
+    "pages": [
+      18
+    ]
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "What is the procedure if a readmitted student encounters a GR24 subject with 80% syllabus overlap with a subject from their earlier regulations?",
+    "expected": "The GR24 subject is substituted with another subject suggested by the college academic administration.",
+    "pages": [
+      19
+    ]
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "Compare the continuous internal assessment and external evaluation components for the second phase of project work, including the major internal assessment activities.",
+    "expected": "Phase II has 40 internal and 60 external marks. Internal: supervisor assessment 20 (five 3-mark presentations: abstract, architectural design, modules, execution cycles 1 and 2; plus a 5-mark report), a departmental road-show evaluation by the Project Review Committee (10), and an eligible project-related activity such as a technical event, MOOC, publication, patent, or hackathon (10). Externally, the report is presented before the Project Review Committee in the presence of an external examiner and evaluated for 60 marks.",
+    "pages": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "question": "What is the exact tuition fee for a newly admitted CSE (AI & ML) student in the 2026–27 academic year?",
+    "expected": null,
+    "pages": []
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "question": "What is the median placement salary of the graduating CSE (AI & ML) batch in 2026?",
+    "expected": null,
+    "pages": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "question": "What is the current annual hostel accommodation fee for a single-occupancy room?",
+    "expected": null,
+    "pages": []
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "question": "What time does the college bus depart from Miyapur on Monday mornings?",
+    "expected": null,
+    "pages": []
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "question": "How many NVIDIA RTX 4090 graphics cards are currently installed in the college's AI and Machine Learning laboratory?",
+    "expected": null,
+    "pages": []
+  }
+]

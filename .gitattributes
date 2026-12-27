@@ -1,0 +1,3 @@
+# Preserve approved dataset hashes and original benchmark bytes across checkouts.
+/evaluation/questions/official*.json -text
+/evaluation/results/official-*/** -text whitespace=cr-at-eol

@@ -1,4 +1,4 @@
-﻿# Evaluation Protocol
+# Evaluation Protocol
 
 ## Dataset
 
@@ -56,7 +56,7 @@ Do not choose or report performance targets as actual results.
 
 The separate [pilot set](../../evaluation/pilot/cases.json) is for technical qualification only. Do not merge it into the official set. The project owner supplies a JSON array containing unique id, category, question, expected and pages fields. Use null and an empty pages array for an unanswerable case. Record and retain the SHA-256 before either run.
 
-Save the owner-authored set as evaluation/questions/official.json. Use the same plugged-in i7 host for both arms, and close any other local assistant instance first. The single command validates the counts and references, copies the input bytes to a dated results folder, checks the SHA-256 before each arm, and runs BM25 followed by hybrid. The only experimental factor is retrieval configuration.
+For owner-supplied questions, verify each proposed answer and its physical PDF pages directly against the source without using the model under evaluation. Record no answer and no pages for a verified unanswerable case. Present all 25 references for owner confirmation before treating the set as official. Save the confirmed set as evaluation/questions/official.json. Use the same plugged-in i7 host for both arms, and close any other local assistant instance first. The single command validates the counts and references, copies the input bytes to a dated results folder, checks the SHA-256 before each arm, and runs BM25 followed by hybrid. The only experimental factor is retrieval configuration.
 
     powershell -NoProfile -ExecutionPolicy Bypass -File scripts/benchmark.ps1 -CheckOnly
     powershell -NoProfile -ExecutionPolicy Bypass -File scripts/benchmark.ps1

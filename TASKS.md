@@ -1,4 +1,4 @@
-﻿# Project Task Register
+# Project Task Register
 
 Status: Pending / Active / Blocked / Complete. Deadline: 22:00 IST, 27 December 2026. Milestone 2 research and packaging may overlap with benchmarking; this does not accept Milestone 1.
 
@@ -31,26 +31,26 @@ Status: Pending / Active / Blocked / Complete. Deadline: 22:00 IST, 27 December 
 
 ### Evaluation
 
-- [ ] M1.10 [Blocked: owner-authored dataset] Author and freeze the 25-question evaluation set.
+- [x] M1.10 Owner approved all 25 references, physical pages and 10/10/5 labels; official dataset frozen.
 - [x] M1.11 Define metrics and evaluation procedure.
-- [ ] M1.12 [Blocked: frozen owner dataset] Run baseline evaluation.
+- [x] M1.12 Official BM25 evaluation captured and graded all 25 responses.
 - [x] M1.13 Select one controlled improvement.
-- [ ] M1.14 [Blocked: frozen owner dataset] Run improved evaluation.
-- [ ] M1.15 Compare both runs.
-- [ ] M1.16 [Blocked: graded official cases] Analyze the three worst failures; pilot-only analysis available.
-- [ ] M1.17 [Blocked: official results] Publish scored evaluation sheets; templates and exporter ready.
-- [ ] M1.18 [Blocked: official evaluation and offline/hardware checks] Milestone 1 review and approval.
+- [x] M1.14 Official hybrid evaluation captured and graded all 25 responses.
+- [x] M1.15 Compare both official configurations with full denominators.
+- [x] M1.16 Document three consequential official failures and proposed fixes.
+- [x] M1.17 Export scored CSV sheets and summary for both official arms.
+- [ ] M1.18 [Blocked: network-disabled verification and second-device check] Milestone 1 review and approval.
 
 ## Milestone 2 - Parts C and D
 
 ### University analysis
 
-- [ ] M2.01 [Blocked: rubric approval] Approve documented provisional scoring methodology.
+- [x] M2.01 Owner approved the documented scoring rubric and its limitations.
 - [x] M2.02 Identify 25 State (Private) universities against the dated UGC snapshot.
-- [ ] M2.03 [Active] Record UGC and NIRF evidence; direct NIRF table fetch limited, transcriptions and primary spot checks documented.
-- [ ] M2.04 [Blocked: rubric approval] Confirm provisional scores and order.
-- [ ] M2.05 [Blocked: rubric approval] Finalize top-five explanation; provisional notes cover ties.
-- [x] M2.06 Prepare and verify 25-row provisional scoring spreadsheet.
+- [x] M2.03 Record UGC and NIRF evidence with the approved source limitations.
+- [x] M2.04 Finalize scores and order; scores unchanged after approval.
+- [x] M2.05 Finalize the top-five explanation and disclose ties.
+- [x] M2.06 Prepare and verify 25-row scoring spreadsheet.
 
 ### Pitch and submission
 
@@ -59,6 +59,6 @@ Status: Pending / Active / Blocked / Complete. Deadline: 22:00 IST, 27 December 
 - [x] M2.09 Record the demo and pitch.
 - [x] M2.10 Prepare the one-page project note.
 - [ ] M2.11 [Blocked: Core 7 unavailable] Verify clean installation on second device; i7 and README verified.
-- [ ] M2.12 Verify all submission artifacts.
+- [x] M2.12 Verify the submission files and README links without rerunning the application. External verification evidence remains pending separately.
 - [ ] M2.13 Milestone 2 review and approval.
 - [ ] M2.14 [Blocked: explicit publishing approval] Publish approved GitHub submission.

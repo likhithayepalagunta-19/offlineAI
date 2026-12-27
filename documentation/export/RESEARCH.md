@@ -1,8 +1,8 @@
-﻿# India campus pilot shortlist | 25 State (Private) universities
+# India campus pilot shortlist | 25 State (Private) universities
 
-**Status: provisional pending scoring-rubric approval.** This is a shortlist among the 25 researched institutions, not an exhaustive ranking of all Indian private universities or a measure of AI adoption.
+**Status: rubric and documented limitations approved by the project owner.** The shortlist is final under that rubric and source snapshot. This is a shortlist among the 25 researched institutions, not an exhaustive ranking of all Indian private universities or a measure of AI adoption.
 
-## Rubric fixed before the draft ranking
+## Approved scoring rubric
 
 | Dimension | Weight | What the evidence can support |
 | --- | ---: | --- |
