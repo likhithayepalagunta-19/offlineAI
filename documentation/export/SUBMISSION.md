@@ -1,0 +1,21 @@
+# Submission Checklist
+
+- [ ] Working local AI assistant.
+- [ ] Model under 4B parameters with license documented.
+- [ ] Public source document of at least 40 pages.
+- [ ] Offline functionality verified.
+- [ ] Page or passage citations verified.
+- [ ] Complete 25-question evaluation spreadsheet.
+- [ ] Baseline versus improved results.
+- [ ] Three worst failures and next steps.
+- [ ] 25-university scoring spreadsheet.
+- [ ] Top-five university explanations.
+- [ ] Three-minute demo and pitch video.
+- [ ] One-page project note.
+- [ ] Actual tools and time spent documented.
+- [ ] Week-one development proposal.
+- [ ] Clean installation and launch verified.
+- [ ] README and setup timing verified.
+- [ ] No secrets or model weights committed.
+- [ ] Final user approval.
+- [ ] GitHub submission published.
