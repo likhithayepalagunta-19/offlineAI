@@ -24,3 +24,7 @@ A clean baseline install on the i7 took 6 min 41 s through the first cited answe
 ## Evaluation
 
 The technology-selection cases under `evaluation/pilot/` are not assignment results. The project owner authors the official 25 questions. See [protocol](documentation/export/EVALUATION.md) and [Milestone 1 plan](documentation/export/M1_PLAN.md).
+
+## Submission materials
+
+See the [submission index](documentation/export/SUBMISSION.md) and [second-device setup](documentation/export/SECOND_DEVICE.md).

@@ -1,21 +1,15 @@
-# Submission Checklist
+﻿# Submission index | 27 December 2026
 
-- [ ] Working local AI assistant.
-- [ ] Model under 4B parameters with license documented.
-- [ ] Public source document of at least 40 pages.
-- [ ] Offline functionality verified.
-- [ ] Page or passage citations verified.
-- [ ] Complete 25-question evaluation spreadsheet.
-- [ ] Baseline versus improved results.
-- [ ] Three worst failures and next steps.
-- [ ] 25-university scoring spreadsheet.
-- [ ] Top-five university explanations.
-- [ ] Three-minute demo and pitch video.
-- [ ] One-page project note.
-- [ ] Actual tools and time spent documented.
-- [ ] Week-one development proposal.
-- [ ] Clean installation and launch verified.
-- [ ] README and setup timing verified.
-- [ ] No secrets or model weights committed.
-- [ ] Final user approval.
-- [ ] GitHub submission published.
+Milestone 1 is **not accepted**. Research and submission preparation overlapped as authorized. No repository was pushed or published.
+
+| Requirement | Evidence | State |
+| --- | --- | --- |
+| Part A: local model, public 40+ page source, evidence | [README](../../README.md), [qualification](M1_QUALIFICATION.md) | Verified on i7 with local loopback; Granite 4.1 3B, 263-page PDF, cited page-6 answer. |
+| Network-disabled repeat and Core 7 check | [second-device and offline procedure](SECOND_DEVICE.md) | Open: Ethernet was active; no evidence from the second laptop. Browser demo used a rejecting external proxy, which does not prove server isolation. |
+| Part B: 25 paired cases, answers, scores, metrics, single-variable comparison | [benchmark protocol](EVALUATION.md), [baseline grading sheet](evaluation-pending/baseline.csv), [hybrid grading sheet](evaluation-pending/hybrid.csv), [pending summary](evaluation-pending/summary.csv) | Runner validated structurally. **Owner dataset not received.** No official results, scores, or comparison claimed. |
+| Part B: three worst failures and fixes | [pilot failure analysis](PILOT_FAILURES.md) | Pilot-only observations. Official worst-three analysis still needs both graded runs. |
+| Part C: 25 private universities, scoring, top five | [scoring sheet](university-scoring.csv), [method and top five](RESEARCH.md) | Draft contains 25 UGC snapshot matches. Order is provisional pending rubric approval; source access and coverage limits are documented. |
+| Part D: three-minute demo and privacy pitch | [demo video](demo-pitch.mp4), [transcript](DEMO_SCRIPT.md) | Recorded from the running local UI, narrated, and checked at 180 seconds. |
+| One-page project note | [one-page PDF](project-note.pdf), [editable note](PROJECT_NOTE.md) | Available; distinguishes measured elapsed time and pilot results from official results. |
+| Setup within ten minutes | [qualification](M1_QUALIFICATION.md), [second-device procedure](SECOND_DEVICE.md) | 6 min 41 s measured on i7; not independently measured on Core 7. |
+| GitHub submission and milestone approvals | Local Git commits | Publication blocked until explicitly approved; final submission not accepted. |

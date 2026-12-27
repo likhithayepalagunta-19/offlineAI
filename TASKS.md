@@ -1,6 +1,6 @@
-# Project Task Register
+﻿# Project Task Register
 
-Status: Pending / Active / Blocked / Complete
+Status: Pending / Active / Blocked / Complete. Deadline: 22:00 IST, 27 December 2026. Milestone 2 research and packaging may overlap with benchmarking; this does not accept Milestone 1.
 
 ## P0 - Foundation
 
@@ -37,28 +37,28 @@ Status: Pending / Active / Blocked / Complete
 - [x] M1.13 Select one controlled improvement.
 - [ ] M1.14 [Blocked: frozen owner dataset] Run improved evaluation.
 - [ ] M1.15 Compare both runs.
-- [ ] M1.16 Analyze the three worst failures.
-- [ ] M1.17 Prepare the evaluation spreadsheet.
+- [ ] M1.16 [Blocked: graded official cases] Analyze the three worst failures; pilot-only analysis available.
+- [ ] M1.17 [Blocked: official results] Publish scored evaluation sheets; templates and exporter ready.
 - [ ] M1.18 [Blocked: official evaluation and offline/hardware checks] Milestone 1 review and approval.
 
 ## Milestone 2 - Parts C and D
 
 ### University analysis
 
-- [ ] M2.01 Define and approve scoring methodology.
-- [ ] M2.02 Identify 25 eligible private universities.
-- [ ] M2.03 Collect and verify public evidence.
-- [ ] M2.04 Score and rank all 25 universities.
-- [ ] M2.05 Explain the top five.
-- [ ] M2.06 Prepare university scoring spreadsheet.
+- [ ] M2.01 [Blocked: rubric approval] Approve documented provisional scoring methodology.
+- [x] M2.02 Identify 25 State (Private) universities against the dated UGC snapshot.
+- [ ] M2.03 [Active] Record UGC and NIRF evidence; direct NIRF table fetch limited, transcriptions and primary spot checks documented.
+- [ ] M2.04 [Blocked: rubric approval] Confirm provisional scores and order.
+- [ ] M2.05 [Blocked: rubric approval] Finalize top-five explanation; provisional notes cover ties.
+- [x] M2.06 Prepare and verify 25-row provisional scoring spreadsheet.
 
 ### Pitch and submission
 
-- [ ] M2.07 Polish the application experience.
-- [ ] M2.08 Prepare the three-minute demo script.
-- [ ] M2.09 Record the demo and pitch.
-- [ ] M2.10 Prepare the one-page project note.
-- [ ] M2.11 Verify clean installation and README.
+- [ ] M2.07 No further application changes planned under the freeze.
+- [x] M2.08 Prepare the three-minute demo script.
+- [x] M2.09 Record the demo and pitch.
+- [x] M2.10 Prepare the one-page project note.
+- [ ] M2.11 [Blocked: Core 7 unavailable] Verify clean installation on second device; i7 and README verified.
 - [ ] M2.12 Verify all submission artifacts.
 - [ ] M2.13 Milestone 2 review and approval.
-- [ ] M2.14 Publish approved GitHub submission.
+- [ ] M2.14 [Blocked: explicit publishing approval] Publish approved GitHub submission.

@@ -1,0 +1,11 @@
+# offlineAI | One-page project note
+
+**What shipped locally.** A CPU-only assistant for the public, 263-page GRIET GR24 B.Tech CSE (AI & ML) regulations and syllabus. It retrieves passages, returns a page link with verified quoted evidence, and abstains when evidence cannot be validated. Its Academic Eligibility Navigator evaluates the documented attendance condition separately, without asking the model to infer policy or a student's approval status.
+
+**Tools.** Python 3.12 with uv; pypdf; SQLite FTS5 BM25; Granite 4.1 3B Q4_K_M on llama.cpp; BGE-small-en-v1.5 with reciprocal rank fusion for the comparison arm; FastAPI and a bundled browser interface. Research uses UGC and NIRF public records. The narrated pitch uses captured local UI, Windows speech synthesis and FFmpeg.
+
+**Time and evidence.** The repository timeline records local foundation at 19:52 IST and model selection at 20:48 IST on 27 Dec 2026: approximately 56 minutes of elapsed project time, not person-hours. The deadline preparation started at about 20:53 IST; official benchmark time is not included until measured. On the i7, uncached setup through the first cited answer took 6 min 41 s with Git and uv installed. Granite gave two cited correct answers out of three answerable pilot questions, abstained on the unanswerable question, and averaged 64.7 seconds per case. This was a four-case pilot, not official accuracy. Hybrid ran end to end but falsely abstained in its answerable smoke test; no improvement is claimed.
+
+**Why on-device.** Questions do not need to be sent to a hosted model; the application reads a locally approved source and answers on the laptop. This reduces unnecessary data transfer, but does not replace access controls, document approvals, or a human path for ambiguous decisions.
+
+**Week one.** Pilot with one academic office and one approved regulation. First verify offline restart and the second laptop, grade the two frozen evaluation arms with advisers, and examine the worst errors. Then define referral rules and build a small reviewer feedback loop. Measure page-citation correctness, missed answers, response time and staff usefulness before expanding the corpus or handling any private records.
